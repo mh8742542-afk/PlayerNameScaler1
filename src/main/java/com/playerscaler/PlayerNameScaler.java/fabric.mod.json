@@ -1,0 +1,12 @@
+package com.playerscaler;
+
+import net.fabricmc.api.ClientModInitializer;
+
+public class PlayerNameScaler implements ClientModInitializer {
+    public static float nameScale = 2.0f;
+
+    @Override
+    public void onInitializeClient() {
+        System.out.println("PlayerNameScaler loaded!");
+    }
+}

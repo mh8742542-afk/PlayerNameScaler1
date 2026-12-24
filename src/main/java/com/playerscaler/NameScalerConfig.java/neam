@@ -1,0 +1,14 @@
+package com.playerscaler;
+
+public class NameScalerConfig {
+    public static String targetPlayer = "";
+    public static float nameScale = 2.0f;
+
+    public static void setPlayer(String name) {
+        targetPlayer = name;
+    }
+
+    public static void setScale(float scale) {
+        nameScale = Math.max(0.5f, Math.min(scale, 5.0f));
+    }
+}
